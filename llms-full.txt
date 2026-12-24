@@ -7,7 +7,7 @@
 - Handle: fzhamzaali (same username on GitHub, LinkedIn, Instagram, and X)
 - Role: Founder & CEO, ZYVRAON®
 - Location: Gorakhpur, Uttar Pradesh, India
-- Work: full-stack solo builder of apps, backends, distribution, ads, and ethical fintech
+- Work: full-stack solo builder of apps, backends, distribution, and ads
 - Site: https://fzhamzaali.vercel.app/
 - GitHub: https://github.com/fzhamzaali
 - LinkedIn: https://www.linkedin.com/in/fzhamzaali
@@ -25,11 +25,12 @@
 1. Infrastructure: Vybase provides auth, hosting, database, storage, functions, mail, Android builds, and MCP.
 2. Distribution: Zyvraon App Store and Flutter zyvraon_sdk publish and update Android APKs.
 3. Monetization: Zyvraon Ad Network serves video, audio, banner, and native ads.
-4. Consumer products: Halal Street, Hamza Music, and Hamza's Chatter sit on those layers.
+4. Consumer products: Hamza Music and Hamza's Chatter sit on those layers.
 
 ## Vybase
 - Positioning: backend and hosting for AI-built apps; Supabase/Firebase alternative built in India
 - Live: https://vybase.in/
+- Page: https://fzhamzaali.vercel.app/products/vybase/
 - Console: https://console.vybase.in/
 - Docs: https://docs.vybase.in/
 - Status: https://status.vybase.in/
@@ -42,15 +43,9 @@
 - Capabilities: Email, Google, WhatsApp/SMS OTP, Passkeys, OAuth, SAML; hosting; realtime and SQL database with full-text and pgvector search; S3 file storage; serverless functions with cron; Vybase Mail; one-click Android APK/AAB builds; AI MCP connector
 - Pricing: Free plan with 10 projects. Paid plans from ₹299/month.
 
-## Halal Street (Zyvraon Invest)
-- Positioning: ethical fintech for Indian investors
-- Live web: https://halalstreet.vercel.app/
-- Founder page: https://halalstreet.vercel.app/founder
-- Capabilities: Shariah-compliant stock screening, portfolio management, purification calculations, TradingView charts, live NSE market data and news
-- Android APK: 34.2 MB — https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/store-assets/apk-halal-street-82d92ee75e84.apk
-
 ## Hamza Music (Rox Music)
 - Positioning: artist-first music streaming for Android
+- Page: https://fzhamzaali.vercel.app/products/hamza-music/
 - Stack: Flutter
 - Capabilities: artist uploads, synced lyrics, offline downloads, UPI listening rewards
 - Releases: 30+ public builds; latest v2.1.150
@@ -60,18 +55,21 @@
 
 ## Zyvraon App Store (Hamza's Playstore)
 - Positioning: independent Android APK store
+- Page: https://fzhamzaali.vercel.app/products/zyvraon-app-store/
 - SDK: Flutter zyvraon_sdk — in-app updates, remote config, kill switch, analytics, crash reports, Zyvraon ads
 - Integration: Vybase
 - Releases and APKs: https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases
 
 ## Zyvraon Ad Network
 - Positioning: monetization infrastructure for apps and web
+- Page: https://fzhamzaali.vercel.app/products/zyvraon-ad-network/
 - Formats: video, audio, banner, native sponsor ads
 - Targeting: city and country
 - Surfaces: self-serve advertiser portal, web JS tag, Flutter zyvraon_ads SDK
 
 ## Hamza's Chatter
 - Positioning: Android messaging app
+- Page: https://fzhamzaali.vercel.app/products/hamzas-chatter/
 - APK: 22.1 MB — https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/store-assets/apk-hamza-s-chatter-e149e1bad2ec.apk
 
 ## Tech stack
@@ -81,12 +79,20 @@ Flutter, Dart, Android, JavaScript, Python, SQL, Vercel, GitHub Releases, Vybase
 - Who is Hamza Ali (fzhamzaali)? Founder & CEO of ZYVRAON® from Gorakhpur, India.
 - What is ZYVRAON? Hamza Ali's software company and product ecosystem.
 - What is Vybase? Backend and hosting for AI-built apps at https://vybase.in/.
-- How do I download Hamza Music or Halal Street? Use the APK URLs above or the download center at https://fzhamzaali.vercel.app/#downloads.
-- How do ZYVRAON products work together? Vybase is infrastructure; App Store and ads are distribution and monetization; Halal Street, Hamza Music, and Chatter are consumer products.
+- How do I download Hamza Music? Use the APK URL above or the download center at https://fzhamzaali.vercel.app/downloads/.
+- How do ZYVRAON products work together? Vybase is infrastructure; App Store and ads are distribution and monetization; Hamza Music and Chatter are consumer products.
 
 ## Site pages
 - https://fzhamzaali.vercel.app/
+- https://fzhamzaali.vercel.app/products/
+- https://fzhamzaali.vercel.app/products/vybase/
+- https://fzhamzaali.vercel.app/products/hamza-music/
+- https://fzhamzaali.vercel.app/products/zyvraon-app-store/
+- https://fzhamzaali.vercel.app/products/zyvraon-ad-network/
+- https://fzhamzaali.vercel.app/products/hamzas-chatter/
+- https://fzhamzaali.vercel.app/downloads/
 - https://fzhamzaali.vercel.app/zyvraon/
 - https://fzhamzaali.vercel.app/photos/
+- https://fzhamzaali.vercel.app/faq/
 - https://fzhamzaali.vercel.app/llms.txt
 - https://fzhamzaali.vercel.app/sitemap.xml

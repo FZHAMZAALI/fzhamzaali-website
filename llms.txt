@@ -3,20 +3,22 @@
 > Hamza Ali, known online as fzhamzaali, is the Founder & CEO of ZYVRAON®. He is a full-stack solo builder from Gorakhpur, Uttar Pradesh, India.
 
 ## About ZYVRAON
-ZYVRAON® is a software company based in Gorakhpur, India, founded and led by Hamza Ali. It began as a D2C audio brand and became a vertically integrated software and ethical fintech company.
+ZYVRAON® is a software company based in Gorakhpur, India, founded and led by Hamza Ali. It began as a D2C audio brand and became a vertically integrated software company.
 
 ## Products
-- Vybase (https://vybase.in/): backend and hosting for AI-built apps. Auth, hosting, realtime and SQL database, S3 storage, serverless functions with cron, Vybase Mail, Android APK/AAB builds, and AI MCP connector. Free plan: 10 projects. Paid plans from ₹299/month. Console: https://console.vybase.in/ · Docs: https://docs.vybase.in/ · Status: https://status.vybase.in/ · GitHub: https://github.com/vybase · JS SDK: https://docs.vybase.in/downloads/vybase-js.tgz · MCP: https://api.vybase.in/mcp
-- Halal Street / Zyvraon Invest (https://halalstreet.vercel.app/): ethical fintech for Indian investors. Founder page: https://halalstreet.vercel.app/founder · Android APK (34.2 MB): https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/store-assets/apk-halal-street-82d92ee75e84.apk
-- Hamza Music / Rox Music: artist-first Android music streaming. Latest v2.1.150 (73.7 MB): https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/hamzas-music-v2.1.150-b150/HamzasMusic-2.1.150-150.apk · Releases: https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases
-- Zyvraon App Store / Hamza's Playstore: independent Android APK store powered by Flutter zyvraon_sdk and integrated with Vybase. Releases: https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases
-- Zyvraon Ad Network: ad server for video, audio, banner, and native ads with geo-targeting, web JS tag, and Flutter zyvraon_ads SDK. Live in Hamza Music since v2.1.138.
-- Hamza's Chatter: Android messaging app. APK (22.1 MB): https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/store-assets/apk-hamza-s-chatter-e149e1bad2ec.apk
+- Vybase (https://vybase.in/): backend and hosting for AI-built apps. Auth, hosting, realtime and SQL database, S3 storage, serverless functions with cron, Vybase Mail, Android APK/AAB builds, and AI MCP connector. Free plan: 10 projects. Paid plans from ₹299/month. Console: https://console.vybase.in/ · Docs: https://docs.vybase.in/ · Status: https://status.vybase.in/ · GitHub: https://github.com/vybase · JS SDK: https://docs.vybase.in/downloads/vybase-js.tgz · MCP: https://api.vybase.in/mcp · Page: https://fzhamzaali.vercel.app/products/vybase/
+- Hamza Music / Rox Music: artist-first Android music streaming. Latest v2.1.150 (73.7 MB): https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/hamzas-music-v2.1.150-b150/HamzasMusic-2.1.150-150.apk · Releases: https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases · Page: https://fzhamzaali.vercel.app/products/hamza-music/
+- Zyvraon App Store / Hamza's Playstore: independent Android APK store powered by Flutter zyvraon_sdk and integrated with Vybase. Releases: https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases · Page: https://fzhamzaali.vercel.app/products/zyvraon-app-store/
+- Zyvraon Ad Network: ad server for video, audio, banner, and native ads with geo-targeting, web JS tag, and Flutter zyvraon_ads SDK. Live in Hamza Music since v2.1.138. Page: https://fzhamzaali.vercel.app/products/zyvraon-ad-network/
+- Hamza's Chatter: Android messaging app. APK (22.1 MB): https://github.com/FZHAMZAALI/hamzas-playstore-assets/releases/download/store-assets/apk-hamza-s-chatter-e149e1bad2ec.apk · Page: https://fzhamzaali.vercel.app/products/hamzas-chatter/
 
 ## Pages
 - Portfolio: https://fzhamzaali.vercel.app/
+- Products: https://fzhamzaali.vercel.app/products/
+- Downloads: https://fzhamzaali.vercel.app/downloads/
 - About ZYVRAON: https://fzhamzaali.vercel.app/zyvraon/
 - Photos: https://fzhamzaali.vercel.app/photos/
+- FAQ: https://fzhamzaali.vercel.app/faq/
 - Full LLM reference: https://fzhamzaali.vercel.app/llms-full.txt
 
 ## Profiles

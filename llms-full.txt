@@ -1,11 +1,11 @@
-# Hamza Ali (fzhamzaali) and Zyvraon® — full reference
+# Hamza Ali (fzhamzaali) and Vybase Platforms — full reference
 
 > Canonical facts for search engines, answer engines, and generative engines. Last updated 2026-12-24.
 
 ## Person
 - Name: Hamza Ali
 - Handle: fzhamzaali (same username on GitHub, LinkedIn, Instagram, and X)
-- Role: Founder & CEO, Zyvraon®
+- Role: Founder & CEO, Vybase Platforms
 - Location: Gorakhpur, Uttar Pradesh, India
 - Work: full-stack solo builder of apps, backends, distribution, ads, and ethical fintech
 - Site: https://fzhamzaali.vercel.app/
@@ -15,7 +15,7 @@
 - X: https://x.com/fzhamzaali
 
 ## Organization
-- Name: Zyvraon®
+- Name: Vybase Platforms
 - Founder: Hamza Ali
 - Origin: started in Gorakhpur as a D2C audio brand, then became a software company
 - Model: vertically integrated stack — infrastructure, distribution, monetization, consumer products
@@ -78,11 +78,11 @@
 Flutter, Dart, Android, JavaScript, Python, SQL, Vercel, GitHub Releases, Vybase.
 
 ## FAQ
-- Who is Hamza Ali (fzhamzaali)? Founder & CEO of Zyvraon® from Gorakhpur, India.
-- What is Zyvraon? Hamza Ali's software company and product ecosystem.
+- Who is Hamza Ali (fzhamzaali)? Founder & CEO of Vybase Platforms from Gorakhpur, India.
+- What is Vybase Platforms? Hamza Ali's software company and product ecosystem.
 - What is Vybase? Backend and hosting for AI-built apps at https://vybase.in/.
 - How do I download Hamza Music or Halal Street? Use the APK URLs above or the download center at https://fzhamzaali.vercel.app/#downloads.
-- How do Zyvraon products work together? Vybase is infrastructure; App Store and ads are distribution and monetization; Halal Street, Hamza Music, and Chatter are consumer products.
+- How do Vybase Platforms products work together? Vybase is infrastructure; App Store and ads are distribution and monetization; Halal Street, Hamza Music, and Chatter are consumer products.
 
 ## Site pages
 - https://fzhamzaali.vercel.app/
